@@ -14,6 +14,7 @@
 
 ## Collections & Data Structures
 - **Set Linkage**: Understanding how sets maintain element order (e.g., LinkedHashSet, TreeSet).
+- **Map Collision**: How the collision is handled internally for HashMap, HashSet.
 - **ArrayList Signature**: The internal structure, performance implications, and methods of ArrayList.
 
 ## Code Complexity & Performance
