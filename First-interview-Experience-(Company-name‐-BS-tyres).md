@@ -9,7 +9,8 @@
 
 ## Spring Framework & Dependency Injection
 - **Spring IoC vs. DI**: Differences and relationships between Inversion of Control (IoC) and Dependency Injection (DI).
-- **Singleton Bean Scope**: Understanding the default bean scope in Spring.
+- **Singleton Bean Scope**: Understanding the default bean scope in Spring. 
+- TODO - what is bean type ?
 - **Spring Beans/Framework**: How Spring manages bean creation, lifecycle, and scope.
 
 ## Collections & Data Structures
