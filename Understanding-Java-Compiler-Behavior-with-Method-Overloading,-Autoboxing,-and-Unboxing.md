@@ -1,7 +1,7 @@
 
 Java’s ability to handle overloaded methods, autoboxing, and unboxing can sometimes be confusing, especially when dealing with method calls involving different types. This guide explains how the Java compiler determines which method to call in various scenarios.
 
-## Scenario 1
+#### Scenario 1
 
 ```java
 fun(5)
