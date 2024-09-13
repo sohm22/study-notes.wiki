@@ -31,11 +31,10 @@ int fun(int a) { return a; }
 **Explanation:**
 
 - In this scenario, `fun(Integer.valueOf(6))` is called with an `Integer` object.
-- Java does not perform autounboxing automatically here to match `int fun(int a)`.
-- Since there is no method `fun` that takes an `Integer` type explicitly defined, this scenario would result in a **compile-time error**.
-- The error occurs because the compiler cannot find a suitable method signature that matches the `Integer` parameter.
+- Java **does perform autounboxing** to match the `int fun(int a)` method. The `Integer` object is automatically converted to its `int` value (`6`).
+- The method `int fun(int a)` is invoked because the autounboxing converts the `Integer` to an `int`.
 
-**Summary:** There is a compile-time error because the `Integer` argument does not match the `int` parameter type.
+**Summary:** AutoUnBoxing happens here, and `int fun(int a)` is called with the unboxed `int` value from the `Integer` object. There should be no compile-time error in this scenario.
 
 ---
 
@@ -75,7 +74,7 @@ int fun(int a) { return a; }
 - The preference order for matching is:
   1. Exact match (no conversion needed).
   2. Compatible match with primitive widening (e.g., `int` to `long`).
-  3. Autoboxing or unboxing (e.g., `int` to `Integer`).
+  3. Autoboxing or unboxing (e.g., `int` to `Integer` and `Integer` to `int`).
 - If no matching method is found, the compiler throws a compile-time error.
 - Method overloading occurs when multiple methods share the same name but have different parameter lists. The compiler decides which method to invoke based on the provided argument types.
 
