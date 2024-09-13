@@ -3,11 +3,11 @@ Java’s ability to handle overloaded methods, autoboxing, and unboxing can some
 
 ## Scenario 1
 
-```start-java
+```java
 fun1(5);
 
 Integer fun(Integer a) { return a; }
-```end-java
+```
 
 ### Explanation:
 
@@ -19,11 +19,11 @@ Integer fun(Integer a) { return a; }
 
 ## Scenario 2
 
-```start-java
+```java
 fun(Integer.valueOf(6));
 
 int fun(int a) { return a; }
-```end-java
+```
 
 ### Explanation:
 
@@ -34,13 +34,13 @@ int fun(int a) { return a; }
 
 ## Scenario 3: Both Methods Are Present
 
-```start-java
+```java
 fun1(5);
 fun(Integer.valueOf(6));
 
 Integer fun(Integer a) { return a; }
 int fun(int a) { return a; }
-```end-java
+```
 
 ### Explanation:
 
