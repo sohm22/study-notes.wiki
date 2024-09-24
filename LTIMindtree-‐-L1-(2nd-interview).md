@@ -73,3 +73,13 @@
 
 - **PUT vs PATCH Difference**  
   `PUT` is used to update a resource entirely, while `PATCH` updates partial data. `PUT` replaces the whole resource, whereas `PATCH` modifies only specified fields.
+
+## **Problem Statement: String Compression**
+
+- Given a string `s` of uppercase letters, compress it by replacing consecutive repeating characters with the count followed by the character. 
+
+### Example:
+#### Input:
+`AAFFFBBBRRR`
+#### Output:
+`2A3F3B3R`
