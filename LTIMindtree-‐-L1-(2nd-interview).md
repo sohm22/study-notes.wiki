@@ -77,7 +77,6 @@
 ## **Problem Statement: String Compression**
 
 - Given a string `s` of uppercase letters, compress it by replacing consecutive repeating characters with the count followed by the character. 
-
 ### Example:
 #### Input:
 `AAFFFBBBRRR`
